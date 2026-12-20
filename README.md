@@ -1,6 +1,6 @@
 # Pixel Platformer
 
-A 2D Pixel Art Platformer Game developed using Godot Engine for gdg project submmition.
+A 2D Pixel Art Platformer Game developed using Godot Engine for gdg project submission.
 
 ## About the Game
 Pixel Platformer is a 2D platformer game where players explore the environment, overcome obstacles, and interact with enemies.
